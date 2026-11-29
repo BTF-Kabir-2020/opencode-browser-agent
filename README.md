@@ -11,7 +11,7 @@
 
 OpenCode plugin for [agent-browser](https://github.com/vercel-labs/agent-browser) - browser automation for AI agents with persistent sessions, dev tools, cross-platform installers (Windows / Linux desktop / Linux VPS-headless) and a rewritten, policy-first skill.
 
-Maintained by **Pouya Ghourchiani (BTF Kabir)**.
+Maintained by **[Mohammad Pouya Ghourchiani](https://ghourchiani.ir)** (BTF Kabir).
 
 > **Note:** This is an independent, third-party project. It is not built by the
 > OpenCode team and is not affiliated with [anomalyco/opencode](https://github.com/anomalyco/opencode)
